@@ -6,4 +6,5 @@ We predict used car prices in Estonia from features like make, model, year and m
 
 Files
 auto24_dataset.csv: the original data
+
 auto24_dataset_clean.csv: the cleaned data the notebook use
